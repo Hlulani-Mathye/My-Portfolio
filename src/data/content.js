@@ -22,7 +22,7 @@ export const skills = [
   { title: 'Business & Systems Analysis', icon: 'Workflow', items: ['Requirements Gathering', 'Requirements Validation', 'Business Process Analysis', 'Functional Decomposition', 'Activity Diagrams', 'Data Flow Diagrams', 'User Stories', 'Acceptance Criteria', 'User Journey Analysis'] },
   { title: 'Testing & Quality Assurance', icon: 'ShieldCheck', items: ['Test Planning', 'Test Strategy', 'Test Case Design', 'Functional Testing', 'System Testing', 'Integration Testing', 'User Acceptance Testing', 'Regression Testing', 'Defect Reporting'] },
   { title: 'Tools & Platforms', icon: 'Wrench', items: ['Visual Studio', 'GitHub', 'Figma', 'Microsoft Planner'] },
-  { title: 'Methodologies', icon: 'RefreshCw', items: ['Agile', 'Scrum', 'Sprint Planning', 'Daily Stand-ups', 'Sprint Reviews', 'Retrospectives' 'WaterFall', 'Six Sigma'] },
+  { title: 'Methodologies', icon: 'RefreshCw', items: ['Agile', 'Scrum', 'Sprint Planning', 'Daily Stand-ups', 'Sprint Reviews', 'Retrospectives', 'WaterFall', 'Six Sigma'] },
 ]
 export const experience = {
   role: 'Software Testing / Business Analysis Intern',
