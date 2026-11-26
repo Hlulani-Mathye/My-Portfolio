@@ -1,11 +1,11 @@
 // All portfolio content lives here. Edit this file to update the site.
 export const profile = {
   name: 'Hlulani Isaac Mathye',
-  headline: 'Business Analyst | Software Tester | Data Analyst',
+  headline: 'Business & System Analyst | Software Tester | Data Analyst',
   tagline: 'Turning business challenges into practical technology solutions.',
   intro: 'I am an Informatics professional interested in business analysis, software quality assurance and data-driven problem-solving. I combine analytical thinking, technical knowledge and practical project experience to help develop effective information systems.',
   location: 'Kaalfontein, Midrand, Johannesburg, South Africa',
-  email: 'Hlulaniisaac@gmail.com', // NOTE: your CV lists hlulaniisaac5@gmail.com - confirm which is correct
+  email: 'Hlulaniisaac5@gmail.com',
   phone: '073 091 9377', phoneHref: '+27730919377',
   whatsapp: '063 617 0680', whatsappHref: '27636170680',
   linkedin: 'https://www.linkedin.com/in/hlulani-isaac-mathye-b98b76263/',
@@ -22,7 +22,7 @@ export const skills = [
   { title: 'Business & Systems Analysis', icon: 'Workflow', items: ['Requirements Gathering', 'Requirements Validation', 'Business Process Analysis', 'Functional Decomposition', 'Activity Diagrams', 'Data Flow Diagrams', 'User Stories', 'Acceptance Criteria', 'User Journey Analysis'] },
   { title: 'Testing & Quality Assurance', icon: 'ShieldCheck', items: ['Test Planning', 'Test Strategy', 'Test Case Design', 'Functional Testing', 'System Testing', 'Integration Testing', 'User Acceptance Testing', 'Regression Testing', 'Defect Reporting'] },
   { title: 'Tools & Platforms', icon: 'Wrench', items: ['Visual Studio', 'GitHub', 'Figma', 'Microsoft Planner'] },
-  { title: 'Methodologies', icon: 'RefreshCw', items: ['Agile', 'Scrum', 'Sprint Planning', 'Daily Stand-ups', 'Sprint Reviews', 'Retrospectives'] },
+  { title: 'Methodologies', icon: 'RefreshCw', items: ['Agile', 'Scrum', 'Sprint Planning', 'Daily Stand-ups', 'Sprint Reviews', 'Retrospectives' 'WaterFall', 'Six Sigma'] },
 ]
 export const experience = {
   role: 'Software Testing / Business Analysis Intern',
